@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header & Footer */
+header {
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+footer {
+  margin-top: auto;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* Quiz Container */
+.quiz-container {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 550px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.timer-box {
+  background: #fee2e2;
+  color: #ef4444;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  float: right;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  margin: 1.5rem 0;
+  font-size: 1.4rem;
+  color: #1f2937;
+}
+
+/* Buttons */
+.option-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.8rem;
+  padding: 1rem;
+  background: #f3f4f6;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.option-btn:hover {
+  background: #e5e7eb;
+  transform: translateY(-2px);
+}
+
+/* .option-btn.selected {
+  background: #dbeafe;
+  border-color: #2563eb;
+  color: #1e40af;
+  font-weight: bold;
+} */
+
+#next-btn {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #10b981;
+  color: white;
+  border: none;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+#next-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+#next-btn:not(:disabled):hover {
+  background: #059669;
+}
+.option-btn.correct {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.option-btn.wrong {
+  background-color: #f44336;
+  color: white;
+}
+
+.option-btn.selected {
+  border: 2px solid #000;
+}
